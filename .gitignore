@@ -1,0 +1,6 @@
+﻿.venv/
+__pycache__/
+*.db
+.idea/
+script.py
+Dockerfile
